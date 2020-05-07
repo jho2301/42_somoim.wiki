@@ -287,3 +287,20 @@
 
 - 배포 자동화 적용 고려
 - slack 42born2code에 앱 설치 가능여부 확인
+
+##  20200507 (목)
+
+### 성과
+
+- 프로그램 모듈화
+- 도커, AWS EC2, AWS RDS 활용한 배포
+
+### 장애물 / 아이디어
+
+- README.md 어떻게 구성할지
+- 42born2code에 배포 불가
+
+### 향후 계획
+
+- README.md 어떻게 구성
+- slack workspace를 활용해 planB로 제작
