@@ -303,4 +303,4 @@
 ### 향후 계획
 
 - README.md 어떻게 구성
-- slack workspace를 활용해 planB로 제작
+- 개인 slack workspace를 활용해 planB로 제작
