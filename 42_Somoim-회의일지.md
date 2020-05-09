@@ -310,3 +310,18 @@
 url란에 한글이 입력되면 slack app이 작동하지 않음 -> slack app url값의 validation 문제
 ### 향후 계획
 테스트 & 디버깅
+
+# 20200509 (토)
+### 성과
+Cukoo workspace에 슬랙 봇 배포 성공
+README.md update
+
+### 장애물 / 아이디어
+Unregister할 때마다 선택 옵션에 somoim이 하나 씩 늘어나는 문제
+배포를 Cukoo workspace, 42_somoim workspace 두 개다 배포 하기로 함. Docker container를 두 개 만들어 해결
+
+### 향후 계획
+youtube 시연 영상 업로드
+42_somoim workspace에 배포
+테스트, 디버깅
+
