@@ -304,3 +304,11 @@
 
 - README.md 어떻게 구성
 - 개인 slack workspace를 활용해 planB로 제작
+
+# 20200507 (목)
+### 성과
+타입스크립트 포팅
+### 장애물 / 아이디어
+url란에 한글이 입력되면 slack app이 작동하지 않음 -> slack app url값의 validation 문제
+### 향후 계획
+테스트 & 디버깅
