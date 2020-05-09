@@ -4,15 +4,17 @@
 
 ## Developing
 
-0. Before you start, RTM if you're not ready [Bolt](https://slack.dev/bolt-js/concepts) [SlackAPI](https://api.slack.com/)
+0. Before you start, RTM if you're not ready   
+[Bolt](https://slack.dev/bolt-js/concepts)   
+[SlackAPI](https://api.slack.com/)  
 
 1. install package
->```zsh
-> $ git clone https://github.com/jho2301/42_Somoim.git
-> $ cd 42_Somoim
-> $ npm install
-> $ npm install -g ts-node
->```
+```zsh
+ $ git clone https://github.com/jho2301/42_Somoim.git
+ $ cd 42_Somoim
+ $ npm install
+ $ npm install -g ts-node
+```
 2. set environment varaibles(you can use [dotenv](https://www.npmjs.com/package/dotenv))
 - SLACK_SIGNING_SECRET
   - Signing secret from the slack app you created in step 0.
@@ -29,9 +31,9 @@
 - PORT
 
 3. run server
->```shell
->$ ts-node src/index.ts
->```
+```shell
+$ ts-node src/index.ts
+```
 
 ## Contributing
 1. If you have some problem with our Somoim slack app or have any ideas to get our app better, please use the **issue** tab of our repository.
