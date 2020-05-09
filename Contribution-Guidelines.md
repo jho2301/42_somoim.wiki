@@ -33,7 +33,7 @@
 >$ ts-node src/index.ts
 >```
 
-## contributing
+## Contributing
 1. If you have some problem with our Somoim slack app or have any ideas to get our app better, please use the **issue** tab of our repository.
 2. If you are going to do some contribution, please **fork the reporsitory**. When you made changes, please update documents about fixes.
 3. Once you have made all your tests, make a **pull request** to our repository.
